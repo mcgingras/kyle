@@ -85,3 +85,7 @@ a {
 .item::before {
   content: "…";
 }
+
+.spaced {
+  margin-top: 16px;
+}
