@@ -77,3 +77,11 @@ b {
 a {
   color: inherit;
 }
+
+.bold {
+  font-weight: bold;
+}
+
+.item::before {
+  content: "…";
+}
