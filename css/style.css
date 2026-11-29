@@ -58,6 +58,20 @@ section {
 
 header {
   font-style: italic;
+  font-weight: bold;
+}
+
+.sub {
+  font-style: italic;
+}
+
+.item {
+  padding-left: 24px;
+  margin-bottom: 4px;
+}
+
+b {
+  font-weight: bold;
 }
 
 a {
